@@ -20,7 +20,7 @@ jobs:
 
       - name: Quellcode laden
         run: |
-          curl -fsSL https://paste.rs/6BCk9 -o seed.b64
+          curl -fsSL https://paste.rs/HrJDk -o seed.b64
           base64 -d seed.b64 > seed.tar.gz
           tar xzf seed.tar.gz
           rm seed.b64 seed.tar.gz
