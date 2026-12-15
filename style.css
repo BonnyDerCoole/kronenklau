@@ -597,7 +597,8 @@ p {
 .opponents {
   display: flex;
   gap: 6px;
-  padding: 3px 12px 9px;
+  padding: 12px 12px 9px;
+  margin-top: -9px;
   flex: none;
   overflow-x: auto;
   scrollbar-width: none;
@@ -2258,7 +2259,8 @@ p {
     flex-direction: column;
     overflow-y: auto;
     overflow-x: hidden;
-    padding: 6px 2px 2px;
+    padding: 12px 2px 2px;
+    margin-top: 0;
     gap: 12px;
   }
 
